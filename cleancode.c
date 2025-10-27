@@ -44,6 +44,7 @@ float calculateAverage(int marks[]){
       return sum/(float)SUBJECTS;
 }
 
+
 //function to determine grade based on average
 
 char calculateGrade(float avg){
